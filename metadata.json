@@ -1,0 +1,8 @@
+{
+  "name": "Remix haru-on",
+  "description": "당신의 하루를 당신답게. AI가 자연어 요청을 이해해 일정, 할 일, 테마, 위젯을 맞춰주는 개인 맞춤형 라이프 플래너입니다. 사용자의 감정과 선호도를 분석해 최적화된 하루를 설계할 수 있도록 돕습니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
